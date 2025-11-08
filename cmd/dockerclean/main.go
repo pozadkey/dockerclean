@@ -1,3 +1,7 @@
-package cli
+package main
 
-func Execute() {}
+import "github.com/pozadkey/dockerclean/internal/cli"
+
+func main() {
+    cli.Execute()
+}
